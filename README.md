@@ -17,14 +17,6 @@ Worked on the game's economy, inventory, data saving, base protection, equipment
 
 **Heavenly** — Discord community
 
-A Discord server I worked on, including custom Python bots for verification, role management, and automation.
-
-**Confeitaria Saturno** — Website
-
-A responsive website for a bakery, with a product catalog, WhatsApp integration, and a design made for both desktop and mobile.
-
-**Other stuff**
-
 I've also made smaller Python programs, interactive websites, and experimented with different game ideas in Roblox Studio.
 
 ### Languages & Tools
