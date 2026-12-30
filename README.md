@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Welcome+to+my+profile!;Bem-vindo+ao+meu+perfil!;Arthur+Henrique+%7C+Desenvolvedor+Python;Construindo+o+DataCore" alt="Welcome to my profile" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Welcome+to+my+profile!;Bem-vindo+ao+meu+perfil!;Arthur+Henrique+%7C+Desenvolvedor+Python" alt="Welcome to my profile" />
 </p>
 
 # Olá! Eu sou Arthur Henrique 
@@ -33,7 +33,6 @@ Plataforma full-stack de gerenciamento e análise de dados desenvolvida com Fast
 
 ### Steal a Sword
 Jogo multiplayer para Roblox com foco em economia, inventário, persistência de dados, proteção de bases e sistemas de equipamentos.
-
 
 ## Foco atual
 
