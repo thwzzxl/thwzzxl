@@ -1,8 +1,10 @@
+# Olá! Eu sou Arthur Henrique 
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Welcome+to+my+profile!;Bem-vindo+ao+meu+perfil!;Arthur+Henrique+%7C+Desenvolvedor+Python" alt="Welcome to my profile" />
 </p>
 
-# Olá! Eu sou Arthur Henrique 
+
 
 ## O que eu faço
 
