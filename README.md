@@ -14,7 +14,7 @@
 
 ## Tecnologias
 
-`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `JWT` `Alembic` `HTML` `CSS` `JavaScript` `Luau` `Roblox Studio`
+`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `JWT` `Alembic` `HTML` `CSS` `JavaScript` `Luau` `Roblox Studio` `IA Generativa` `LLMs` `Prompt Engineering`
 
 ## Onde me encontrar
 
