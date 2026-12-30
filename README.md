@@ -4,10 +4,6 @@
 
 # Olá! Eu sou Arthur Henrique 
 
-## Sobre mim
-
-Sou desenvolvedor com foco em Python, backend, APIs e gerenciamento de dados. Gosto de transformar ideias em aplicações funcionais, organizadas e fáceis de manter.
-
 ## O que eu faço
 
 - 🐍 Desenvolvimento backend com Python
