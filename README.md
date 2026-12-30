@@ -10,7 +10,6 @@
 - ⚙️ Criação de APIs REST com FastAPI
 - 🗄️ Modelagem e gerenciamento de bancos de dados
 - 🌐 Desenvolvimento de interfaces web
-- 📚 Aprendizado contínuo e compartilhamento de conhecimento
 
 ## Tecnologias
 
@@ -28,7 +27,7 @@
 Plataforma full-stack de gerenciamento e análise de dados desenvolvida com FastAPI, PostgreSQL e JavaScript puro.
 
 ### Steal a Sword
-Jogo multiplayer para Roblox com foco em economia, inventário, persistência de dados, proteção de bases e sistemas de equipamentos.
+Jogo multiplayer para Roblox com foco em economia, inventário, proteção de bases e sistemas de equipamentos.
 
 ## Foco atual
 
